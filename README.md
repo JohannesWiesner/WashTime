@@ -12,7 +12,7 @@ WashTime calculates the **start delay** to enter on a washing machine. It works 
 
 ## Screenshots
 
-<img src="https://johanneswiesner.github.io/WashTime/docs/home.png" width="30%" alt="Schedule in English"> <img src="https://johanneswiesner.github.io/WashTime/docs/settings.png" width="30%" alt="Settings"> <img src="https://johanneswiesner.github.io/WashTime/docs/dark.png" width="30%" alt="Dark mode">
+<img src="docs/home.png" width="30%" alt="Schedule in English"> <img src="docs/settings.png" width="30%" alt="Settings"> <img src="docs/dark.png" width="30%" alt="Dark mode">
 
 ## Features
 

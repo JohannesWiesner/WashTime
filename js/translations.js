@@ -1,0 +1,35 @@
+const labels = {
+  program:['Wash program','Waschprogramm'], edit:['Edit','Bearbeiten'],
+  duration:['Duration (h/min)','Waschdauer (h/min)'], finish:['Finish at','Fertig um'],
+  delay:['Start delay','Startverzögerung'], schedule:['Schedule','Zeitplan'],
+  auto:['Automatic','Automatisch'], settings:['Quiet hours & settings','Ruhezeiten & Einstellungen'],
+  spin:['Spin','Schleudern'], start:['Wash starts','Waschbeginn'], loud:['Spin starts','Schleudern ab'],
+  done:['Laundry ready','Wäsche fertig'], today:['Today','Heute'], tomorrow:['Tomorrow','Morgen'],
+  mode:['Target time','Wunschzeit'], closest:['Closest','Möglichst genau'], before:['No later than','Spätestens'],
+  after:['No earlier than','Frühestens'], conflicts:['If times conflict','Bei Konflikten'],
+  strict:['Find the best allowed time','Beste erlaubte Zeit wählen'], warn:['Warn only','Ruhezeiten nur als Warnung'],
+  washWarning:['Washing during quiet hours','Waschen in der Ruhezeit'],
+  spinWarning:['Spinning during quiet hours','Schleudern in der Ruhezeit'],
+  clear:['Quiet hours respected','Ruhezeiten eingehalten'], off:['No quiet hours set','Keine Ruhezeiten aktiv'],
+  manual:['Manual','Manuell'], early:['early','früher'], late:['late','später'], exact:['Right on time','Genau zur Wunschzeit'],
+  none:['No matching delay','Keine passende Einstellung'],
+  advice:['Change the settings or tap + to try a delay.','Ändere die Einstellungen oder prüfe mit + eine Startzeit.'],
+  max:['Maximum delay in hours','Maximale Startverzögerung in Stunden'], step:['Timer step in minutes','Timer-Schrittweite in Minuten'],
+  quiet:['Quiet hours','Ruhezeiten'], note:['Select the days each rule starts. Equal times cover a full day.','Wähle die Tage, an denen die Regel beginnt. Gleiche Uhrzeiten sperren den ganzen Tag.'],
+  active:['Active','Aktiv'], wash:['No washing','Kein Waschen'], noSpin:['No spinning','Kein Schleudern'],
+  from:['From','Von'], to:['Until','Bis'], remove:['Remove','Entfernen'], add:['Add quiet hours','Ruhezeit hinzufügen'],
+  programs:['Wash programs','Waschprogramme'], addProgram:['Add program','Programm hinzufügen'],
+  name:['Name','Name'], length:['Duration (h/min)','Dauer (h/min)'], noise:['Loud spin at the end (min)','Lautes Schleudern am Ende (min)'],
+  save:['Save','Speichern'], cancel:['Cancel','Abbrechen'], title:['Settings','Einstellungen'],
+  cotton:['Cotton 40 °C','Baumwolle 40 °C'], new:['New','Neu'], help:['Help','Hilfe'],
+  invalid:['Check all times (HH:MM), program names, weekdays and timer limits. Spin time cannot exceed the program duration.','Prüfe Uhrzeiten (HH:MM), Programmnamen, Wochentage und Timergrenzen. Die Schleuderzeit darf die Programmdauer nicht überschreiten.'],
+  less:['One step less','Ein Schritt weniger'], more:['One step more','Ein Schritt mehr'],
+  days:['Mo Tu We Th Fr Sa Su','Mo Di Mi Do Fr Sa So'],
+  modeHelp:[
+    'You want to finish at 09:00. The nearest available times are 08:50 and 09:20.|Closest picks 08:50 because ten minutes early is closer than twenty minutes late. Ties go to the earlier time.|No later than picks 08:50 so you can leave at 09:00.|No earlier than picks 09:20 if you only get home at 09:00. All three choose 09:00 if available.',
+    'Du möchtest um 09:00 Uhr fertig sein. Möglich sind 08:50 und 09:20 Uhr.|Möglichst genau wählt 08:50 Uhr. Zehn Minuten früher liegen näher als zwanzig Minuten später. Bei Gleichstand zählt die frühere Zeit.|Spätestens wählt 08:50 Uhr, damit du um 09:00 Uhr loskommst.|Frühestens wählt 09:20 Uhr, wenn du erst um 09:00 Uhr heimkommst. Ist 09:00 Uhr möglich, wählen alle drei diese Zeit.'],
+  conflictsHelp:[
+    'Suppose you can finish at 08:00, but spinning is blocked until 08:00. The final 40 minutes start at 07:20.|Find the best allowed time skips this delay. With half-hour steps and Closest, the wash ends at 09:00 and spinning starts at 08:20.|Warn only keeps 08:00 and flags the conflict. If no allowed time meets a strict deadline, there is no automatic suggestion. Use + and − to check manually.',
+    'Du kannst um 08:00 Uhr fertig sein, doch bis dahin gilt Schleuderruhe. Die letzten 40 Minuten beginnen um 07:20 Uhr.|Beste erlaubte Zeit wählen überspringt diesen Timer. Bei halbstündigen Schritten und „Möglichst genau“ endet die Wäsche um 09:00 Uhr. Geschleudert wird ab 08:20 Uhr.|Ruhezeiten nur als Warnung behält 08:00 Uhr bei und zeigt den Konflikt. Ist bei strikten Regeln keine erlaubte Zeit bis zur Frist möglich, gibt es keinen Vorschlag. Mit + und − kannst du selbst prüfen.']
+}
+export const translate = language => key => labels[key][language==='de'?1:0]

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WashTime</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg">
+<link rel="stylesheet" href="css/style.css">
+<script type="module" src="js/app.js"></script>
+</head>
+<body>
+<header>
+<span><img src="icons/icon.svg" width="39" alt="">WashTime</span>
+<div class="row"><small id="clock"></small>
+<select id="language" aria-label="Language / Sprache"><option value="en" aria-label="English">🇬🇧</option><option value="de" aria-label="Deutsch">🇩🇪</option></select>
+<button id="edit" aria-label="Settings">⚙</button></div>
+</header>
+<main><section>
+<div class="row"><b data-label="program"></b><button id="manage" data-label="edit"></button></div>
+<div id="chips"></div>
+<div class="row">
+<label><span data-label="duration"></span><input id="duration" inputmode="numeric" maxlength="5" placeholder="01:10"></label>
+<label><span data-label="finish"></span><input id="end" inputmode="numeric" maxlength="5" placeholder="08:00"></label>
+</div>
+<div class="row"><small id="spin"></small><small id="day"></small></div>
+</section></main>
+<section id="hero"><b data-label="delay"></b>
+<div class="row"><button id="minus">−</button><strong id="result" aria-live="polite"></strong><button id="plus">+</button></div>
+<div id="diff"></div><div id="status"></div></section>
+<section><div class="row"><h3 data-label="schedule"></h3><button id="auto" data-label="auto"></button></div>
+<div id="plan"></div><button id="settings" style="width:100%" data-label="settings"></button></section>
+<dialog id="dlg"><form id="form" novalidate></form></dialog>
+</body></html>

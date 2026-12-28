@@ -8,10 +8,10 @@ permissions:
   contents: read
 jobs:
   test:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with:
           node-version: 22
       - run: node --test
@@ -20,7 +20,7 @@ jobs:
           python3 -m venv "$RUNNER_TEMP/qa"
           source "$RUNNER_TEMP/qa/bin/activate"
           pip install playwright==1.51.0
-          python -m playwright install --with-deps chromium
+          python -m playwright install --only-shell chromium
           python tests/browser.py
       - run: |
           mkdir public
@@ -32,7 +32,7 @@ jobs:
   deploy:
     needs: test
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     permissions:
       contents: read
       pages: write
